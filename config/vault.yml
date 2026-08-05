@@ -1,0 +1,21 @@
+# vaultHealth plugin configuration.
+api-url: "http://127.0.0.1:8200"
+tls:
+  verify: true
+  ca-cert: ""
+  cert-file: ""
+  key-file: ""
+limits:
+  # maximum acceptable API response time in milliseconds
+  max-response-time: 2000
+alerts:
+  sealed-vault: true
+  leader-changes: true
+  version-updates: true
+cluster-checks:
+  check-configuration: true
+  check-node-health: true
+  check-quorum: true
+  check-performance: false
+  # requires a policy allowing sys/metrics
+  check-metrics: false
